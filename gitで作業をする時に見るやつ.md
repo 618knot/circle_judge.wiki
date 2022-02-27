@@ -7,5 +7,5 @@
 `git checkout your_branch`  
 `git merge dev`
 
-##作業ブランチを間違えたとき
+## 作業ブランチを間違えたとき
 [ここ](https://qiita.com/nakaji0210/items/dc21de47c617b0d0eebf)を参照
